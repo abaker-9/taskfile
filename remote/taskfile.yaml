@@ -1,0 +1,7 @@
+# remote/taskfile.yaml
+version: '3'
+tasks:
+  hello:
+    desc: Remote task!
+    cmds:
+      - echo "Hello from remote!!"

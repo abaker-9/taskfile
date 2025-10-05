@@ -1,0 +1,11 @@
+# remote/taskfile.yaml
+version: '3'
+includes:
+  central:
+    flatten: true
+    taskfile: https://storage.googleapis.com/public-artifacts/taskfile1.yaml
+tasks:
+  default:
+    desc: List all tasks
+    cmds:
+      - task --list

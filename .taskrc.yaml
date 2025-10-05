@@ -1,0 +1,12 @@
+# Global settings
+verbose: false
+concurrency: 2
+
+# Enable experimental features
+experiments:
+  REMOTE_TASKFILES: 1
+
+remote:
+  cache-expiry: 60m     # TTL for remote file cache
+  timeout: 30s           # optional, HTTP fetch timeout
+  offline: false        # optional
